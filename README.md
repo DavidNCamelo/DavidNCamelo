@@ -10,13 +10,13 @@
 
 | Category | Tech Path |
 | ------ | ---------------------------------------------- |
-| **Data Vizualization No-Code** | <img height="47" src="https://img.icons8.com/color/200/power-bi.png"/> ![Tableau](https://go-skill-icons.vercel.app/api/icons?i=tableau) ![Looker Studio](https://go-skill-icons.vercel.app/api/icons?i=looker) |
+| **Data Vizualization No-Code** | <img height="47" src="https://img.icons8.com/color/200/power-bi.png"/> <img height="47" src="https://img.icons8.com/?size=100&id=4jtI0fEoczjg&format=png&color=000000"/> ![Looker Studio](https://go-skill-icons.vercel.app/api/icons?i=looker) |
 | **Data treatment and visualization with code** | [![Data Code](https://skillicons.dev/icons?i=py,r)](https://skillicons.dev) |
 | **Libraries** | ![Data viz Libraries](https://go-skill-icons.vercel.app/api/icons?i=pandas,matplotlib,numpy) <!-- Plotly --><img src="https://images.plot.ly/logo/new-branding/plotly-logomark.png" alt="Plotly" height="50px" /> <!-- ggplot2 --><img src="https://raw.githubusercontent.com/rstudio/hex-stickers/master/PNG/ggplot2.png" alt="ggplot2" height="50px" /> <!-- Shiny --><img src="https://raw.githubusercontent.com/rstudio/hex-stickers/master/PNG/shiny.png" alt="Shiny" height="50px" /> |
-| **Querying data over SQL motors** | ![SQL](https://go-skill-icons.vercel.app/api/icons?i=postgres,mysql,sqlite) ![BQ](https://go-skill-icons.vercel.app/api/icons?i=bigquery) |
-| **Version control** | ![git](https://go-skill-icons.vercel.app/api/icons?i=git) |
-| &nbsp;&nbsp;&nbsp;&nbsp; Over | ![github](https://go-skill-icons.vercel.app/api/icons?i=github,gitlab,bitbucket) |
-| **Traditional IDE** | ![vscode](https://go-skill-icons.vercel.app/api/icons?i=vscode) <img src="https://github.com/posit-dev/positron/blob/main/positron-product-icons/positron.png?raw=true" alt="Positron" height="50px" /> |
+| **Querying data over SQL motors** |  <img height="47" src="https://img.icons8.com/?size=100&id=J6KcaRLsTgpZ&format=png&color=000000"/> ![BQ](https://go-skill-icons.vercel.app/api/icons?i=bigquery) |
+| **Version control** | <img height="47" src="https://img.icons8.com/?size=100&id=6Qr2kBSBemvq&format=png&color=000000"/> |
+| &nbsp;&nbsp;&nbsp;&nbsp; Over |  <img height="47" src="https://img.icons8.com/?size=100&id=AZOZNnY73haj&format=png&color=000000"/> |
+| **Traditional IDE** |  <img height="47" src="https://img.icons8.com/?size=100&id=0OQR1FYCuA9f&format=png&color=000000"/> <img src="https://github.com/posit-dev/positron/blob/main/positron-product-icons/positron.png?raw=true" alt="Positron" height="50px" /> |
 | **Anotation, colaboration no code** | ![Notion](https://skillicons.dev/icons?i=notion) |
 
 # 📊 GitHub Stats:
